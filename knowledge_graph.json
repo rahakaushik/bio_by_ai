@@ -871,6 +871,90 @@
     {
       "id": "Autoimmunity",
       "type": "Disease"
+    },
+    {
+      "id": "SASP",
+      "type": "Hallmark"
+    },
+    {
+      "id": "Tissue Fibrosis",
+      "type": "Disease"
+    },
+    {
+      "id": "Metabolic Decline",
+      "type": "Disease"
+    },
+    {
+      "id": "uPAR",
+      "type": "Protein"
+    },
+    {
+      "id": "Senolytic CAR T Cells",
+      "type": "Drug"
+    },
+    {
+      "id": "Cytokine Release Syndrome",
+      "type": "Disease"
+    },
+    {
+      "id": "PKC\u03b7",
+      "type": "Protein"
+    },
+    {
+      "id": "AGPS",
+      "type": "Protein"
+    },
+    {
+      "id": "Ferroptosis",
+      "type": "Hallmark"
+    },
+    {
+      "id": "Vascular Calcification",
+      "type": "Disease"
+    },
+    {
+      "id": "Chronic Kidney Disease",
+      "type": "Disease"
+    },
+    {
+      "id": "AI-designed peptide",
+      "type": "Drug"
+    },
+    {
+      "id": "Lipid Nanoparticles",
+      "type": "Drug"
+    },
+    {
+      "id": "Cardiovascular Aging",
+      "type": "Hallmark"
+    },
+    {
+      "id": "NeuroTAC",
+      "type": "Drug"
+    },
+    {
+      "id": "BioresTAC",
+      "type": "Drug"
+    },
+    {
+      "id": "LYTACs",
+      "type": "Drug"
+    },
+    {
+      "id": "Sortilin",
+      "type": "Protein"
+    },
+    {
+      "id": "Neurotensin",
+      "type": "Protein"
+    },
+    {
+      "id": "MMP",
+      "type": "Protein"
+    },
+    {
+      "id": "Psoriasis",
+      "type": "Disease"
     }
   ],
   "links": [
@@ -2499,6 +2583,162 @@
       "target": "Hyper-inflammation",
       "label": "inhibits",
       "paper_slug": "editions/2026-11-21/story_2.html"
+    },
+    {
+      "source": "cellular senescence",
+      "target": "SASP",
+      "label": "produces",
+      "paper_slug": "editions/2026-11-28/story_0.html"
+    },
+    {
+      "source": "cellular senescence",
+      "target": "uPAR",
+      "label": "expresses",
+      "paper_slug": "editions/2026-11-28/story_0.html"
+    },
+    {
+      "source": "SASP",
+      "target": "Systemic Inflammation",
+      "label": "causes",
+      "paper_slug": "editions/2026-11-28/story_0.html"
+    },
+    {
+      "source": "SASP",
+      "target": "Tissue Fibrosis",
+      "label": "causes",
+      "paper_slug": "editions/2026-11-28/story_0.html"
+    },
+    {
+      "source": "SASP",
+      "target": "Metabolic Decline",
+      "label": "causes",
+      "paper_slug": "editions/2026-11-28/story_0.html"
+    },
+    {
+      "source": "Senolytic CAR T Cells",
+      "target": "uPAR",
+      "label": "targets",
+      "paper_slug": "editions/2026-11-28/story_0.html"
+    },
+    {
+      "source": "Senolytic CAR T Cells",
+      "target": "cellular senescence",
+      "label": "inhibits",
+      "paper_slug": "editions/2026-11-28/story_0.html"
+    },
+    {
+      "source": "Senolytic CAR T Cells",
+      "target": "Liver Fibrosis",
+      "label": "treats",
+      "paper_slug": "editions/2026-11-28/story_0.html"
+    },
+    {
+      "source": "Senolytic CAR T Cells",
+      "target": "Cytokine Release Syndrome",
+      "label": "causes",
+      "paper_slug": "editions/2026-11-28/story_0.html"
+    },
+    {
+      "source": "Chronic Kidney Disease",
+      "target": "PKC\u03b7",
+      "label": "increases",
+      "paper_slug": "editions/2026-11-28/story_1.html"
+    },
+    {
+      "source": "PKC\u03b7",
+      "target": "AGPS",
+      "label": "relocates",
+      "paper_slug": "editions/2026-11-28/story_1.html"
+    },
+    {
+      "source": "AGPS",
+      "target": "Ferroptosis",
+      "label": "causes",
+      "paper_slug": "editions/2026-11-28/story_1.html"
+    },
+    {
+      "source": "Ferroptosis",
+      "target": "Vascular Calcification",
+      "label": "causes",
+      "paper_slug": "editions/2026-11-28/story_1.html"
+    },
+    {
+      "source": "AI-designed peptide",
+      "target": "PKC\u03b7",
+      "label": "inhibits interaction with",
+      "paper_slug": "editions/2026-11-28/story_1.html"
+    },
+    {
+      "source": "AI-designed peptide",
+      "target": "AGPS",
+      "label": "inhibits mislocalization of",
+      "paper_slug": "editions/2026-11-28/story_1.html"
+    },
+    {
+      "source": "AI-designed peptide",
+      "target": "Vascular Calcification",
+      "label": "treats",
+      "paper_slug": "editions/2026-11-28/story_1.html"
+    },
+    {
+      "source": "Lipid Nanoparticles",
+      "target": "AI-designed peptide",
+      "label": "delivers",
+      "paper_slug": "editions/2026-11-28/story_1.html"
+    },
+    {
+      "source": "Vascular Calcification",
+      "target": "Cardiovascular Aging",
+      "label": "causes",
+      "paper_slug": "editions/2026-11-28/story_1.html"
+    },
+    {
+      "source": "NeuroTAC",
+      "target": "Sortilin",
+      "label": "recruits",
+      "paper_slug": "editions/2026-11-28/story_2.html"
+    },
+    {
+      "source": "Neurotensin",
+      "target": "Sortilin",
+      "label": "binds",
+      "paper_slug": "editions/2026-11-28/story_2.html"
+    },
+    {
+      "source": "MMP",
+      "target": "BioresTAC",
+      "label": "activates",
+      "paper_slug": "editions/2026-11-28/story_2.html"
+    },
+    {
+      "source": "BioresTAC",
+      "target": "Cancer",
+      "label": "treats",
+      "paper_slug": "editions/2026-11-28/story_2.html"
+    },
+    {
+      "source": "BioresTAC",
+      "target": "Psoriasis",
+      "label": "treats",
+      "paper_slug": "editions/2026-11-28/story_2.html"
+    },
+    {
+      "source": "Cancer",
+      "target": "MMP",
+      "label": "increases",
+      "paper_slug": "editions/2026-11-28/story_2.html"
+    },
+    {
+      "source": "Psoriasis",
+      "target": "MMP",
+      "label": "increases",
+      "paper_slug": "editions/2026-11-28/story_2.html"
+    },
+    {
+      "source": "Aging",
+      "target": "inflammaging",
+      "label": "causes",
+      "paper_slug": "editions/2026-11-28/story_2.html"
     }
   ]
 }
