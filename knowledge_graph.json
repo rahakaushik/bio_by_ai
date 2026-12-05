@@ -955,6 +955,46 @@
     {
       "id": "Psoriasis",
       "type": "Disease"
+    },
+    {
+      "id": "Metabolic failure",
+      "type": "Disease"
+    },
+    {
+      "id": "Small-molecule senolytics",
+      "type": "Drug"
+    },
+    {
+      "id": "Metabolic Optimizers",
+      "type": "Drug"
+    },
+    {
+      "id": "Systemic Aging",
+      "type": "Hallmark"
+    },
+    {
+      "id": "Aging Resilience",
+      "type": "Hallmark"
+    },
+    {
+      "id": "Neurodegenerative Diseases",
+      "type": "Disease"
+    },
+    {
+      "id": "Renal Disease",
+      "type": "Disease"
+    },
+    {
+      "id": "Time-Restricted Eating",
+      "type": "Drug"
+    },
+    {
+      "id": "Aerobic Exercise",
+      "type": "Drug"
+    },
+    {
+      "id": "Visceral Fat",
+      "type": "Hallmark"
     }
   ],
   "links": [
@@ -2739,6 +2779,102 @@
       "target": "inflammaging",
       "label": "causes",
       "paper_slug": "editions/2026-11-28/story_2.html"
+    },
+    {
+      "source": "cellular senescence",
+      "target": "SASP",
+      "label": "secretes",
+      "paper_slug": "editions/2026-12-05/story_0.html"
+    },
+    {
+      "source": "SASP",
+      "target": "inflammaging",
+      "label": "drives",
+      "paper_slug": "editions/2026-12-05/story_0.html"
+    },
+    {
+      "source": "inflammaging",
+      "target": "Metabolic failure",
+      "label": "accelerates",
+      "paper_slug": "editions/2026-12-05/story_0.html"
+    },
+    {
+      "source": "Small-molecule senolytics",
+      "target": "cellular senescence",
+      "label": "clears",
+      "paper_slug": "editions/2026-12-05/story_0.html"
+    },
+    {
+      "source": "uPAR",
+      "target": "cellular senescence",
+      "label": "overexpressed in",
+      "paper_slug": "editions/2026-12-05/story_0.html"
+    },
+    {
+      "source": "Senolytic CAR T Cells",
+      "target": "cellular senescence",
+      "label": "clears",
+      "paper_slug": "editions/2026-12-05/story_0.html"
+    },
+    {
+      "source": "Senolytic CAR T Cells",
+      "target": "metabolic dysfunction",
+      "label": "treats",
+      "paper_slug": "editions/2026-12-05/story_0.html"
+    },
+    {
+      "source": "Senolytic CAR T Cells",
+      "target": "Neurotoxicity",
+      "label": "causes",
+      "paper_slug": "editions/2026-12-05/story_0.html"
+    },
+    {
+      "source": "Aging Resilience",
+      "target": "Systemic Aging",
+      "label": "inhibits",
+      "paper_slug": "editions/2026-12-05/story_1.html"
+    },
+    {
+      "source": "Biological Aging",
+      "target": "All-Cause Mortality",
+      "label": "increases",
+      "paper_slug": "editions/2026-12-05/story_1.html"
+    },
+    {
+      "source": "Biological Aging",
+      "target": "NAD+",
+      "label": "decreases",
+      "paper_slug": "editions/2026-12-05/story_2.html"
+    },
+    {
+      "source": "Time-Restricted Eating",
+      "target": "Visceral Fat",
+      "label": "decreases",
+      "paper_slug": "editions/2026-12-05/story_2.html"
+    },
+    {
+      "source": "NR",
+      "target": "Biological Aging",
+      "label": "slows",
+      "paper_slug": "editions/2026-12-05/story_2.html"
+    },
+    {
+      "source": "Time-Restricted Eating",
+      "target": "Biological Aging",
+      "label": "slows",
+      "paper_slug": "editions/2026-12-05/story_2.html"
+    },
+    {
+      "source": "Aerobic Exercise",
+      "target": "Biological Aging",
+      "label": "slows",
+      "paper_slug": "editions/2026-12-05/story_2.html"
+    },
+    {
+      "source": "IL-6",
+      "target": "inflammation",
+      "label": "indicates",
+      "paper_slug": "editions/2026-12-05/story_2.html"
     }
   ]
 }
