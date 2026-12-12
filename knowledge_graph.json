@@ -995,6 +995,66 @@
     {
       "id": "Visceral Fat",
       "type": "Hallmark"
+    },
+    {
+      "id": "Senescent Cells",
+      "type": "Hallmark"
+    },
+    {
+      "id": "NASH",
+      "type": "Disease"
+    },
+    {
+      "id": "Cardiovascular Fibrosis",
+      "type": "Disease"
+    },
+    {
+      "id": "GN-g-ARV",
+      "type": "Drug"
+    },
+    {
+      "id": "PROTAC",
+      "type": "Drug"
+    },
+    {
+      "id": "BRD4",
+      "type": "Protein"
+    },
+    {
+      "id": "SA-\u03b2-gal",
+      "type": "Protein"
+    },
+    {
+      "id": "Pulmonary Hemorrhage",
+      "type": "Disease"
+    },
+    {
+      "id": "Cardiotoxicity",
+      "type": "Disease"
+    },
+    {
+      "id": "Cachexia",
+      "type": "Disease"
+    },
+    {
+      "id": "SOX10",
+      "type": "Gene"
+    },
+    {
+      "id": "OLIG2",
+      "type": "Gene"
+    },
+    {
+      "id": "Myelin",
+      "type": "Protein"
+    },
+    {
+      "id": "Neurodegenerative Conditions",
+      "type": "Disease"
+    },
+    {
+      "id": "Tumorigenesis",
+      "type": "Disease"
     }
   ],
   "links": [
@@ -2875,6 +2935,144 @@
       "target": "inflammation",
       "label": "indicates",
       "paper_slug": "editions/2026-12-05/story_2.html"
+    },
+    {
+      "source": "Senescent Cells",
+      "target": "SASP",
+      "label": "secretes",
+      "paper_slug": "editions/2026-12-12/story_0.html"
+    },
+    {
+      "source": "SASP",
+      "target": "inflammaging",
+      "label": "causes",
+      "paper_slug": "editions/2026-12-12/story_0.html"
+    },
+    {
+      "source": "Senescent Cells",
+      "target": "uPAR",
+      "label": "expresses",
+      "paper_slug": "editions/2026-12-12/story_0.html"
+    },
+    {
+      "source": "Senolytic CAR T Cells",
+      "target": "Senescent Cells",
+      "label": "clears",
+      "paper_slug": "editions/2026-12-12/story_0.html"
+    },
+    {
+      "source": "Senolytic CAR T Cells",
+      "target": "NASH",
+      "label": "treats",
+      "paper_slug": "editions/2026-12-12/story_0.html"
+    },
+    {
+      "source": "Senolytic CAR T Cells",
+      "target": "Cardiovascular Fibrosis",
+      "label": "treats",
+      "paper_slug": "editions/2026-12-12/story_0.html"
+    },
+    {
+      "source": "cellular senescence",
+      "target": "Liver Fibrosis",
+      "label": "causes",
+      "paper_slug": "editions/2026-12-12/story_1.html"
+    },
+    {
+      "source": "GN-g-ARV",
+      "target": "Liver Fibrosis",
+      "label": "treats",
+      "paper_slug": "editions/2026-12-12/story_1.html"
+    },
+    {
+      "source": "GN-g-ARV",
+      "target": "cellular senescence",
+      "label": "inhibits",
+      "paper_slug": "editions/2026-12-12/story_1.html"
+    },
+    {
+      "source": "GN-g-ARV",
+      "target": "BRD4",
+      "label": "degrades",
+      "paper_slug": "editions/2026-12-12/story_1.html"
+    },
+    {
+      "source": "SA-\u03b2-gal",
+      "target": "GN-g-ARV",
+      "label": "activates",
+      "paper_slug": "editions/2026-12-12/story_1.html"
+    },
+    {
+      "source": "PROTAC",
+      "target": "BRD4",
+      "label": "degrades",
+      "paper_slug": "editions/2026-12-12/story_1.html"
+    },
+    {
+      "source": "PROTAC",
+      "target": "Pulmonary Hemorrhage",
+      "label": "causes",
+      "paper_slug": "editions/2026-12-12/story_1.html"
+    },
+    {
+      "source": "PROTAC",
+      "target": "Cardiotoxicity",
+      "label": "causes",
+      "paper_slug": "editions/2026-12-12/story_1.html"
+    },
+    {
+      "source": "PROTAC",
+      "target": "Cachexia",
+      "label": "causes",
+      "paper_slug": "editions/2026-12-12/story_1.html"
+    },
+    {
+      "source": "Aging",
+      "target": "Myelin",
+      "label": "degrades",
+      "paper_slug": "editions/2026-12-12/story_2.html"
+    },
+    {
+      "source": "Neurodegenerative Conditions",
+      "target": "Myelin",
+      "label": "degrades",
+      "paper_slug": "editions/2026-12-12/story_2.html"
+    },
+    {
+      "source": "SOX10",
+      "target": "Myelin",
+      "label": "restores",
+      "paper_slug": "editions/2026-12-12/story_2.html"
+    },
+    {
+      "source": "OLIG2",
+      "target": "Myelin",
+      "label": "restores",
+      "paper_slug": "editions/2026-12-12/story_2.html"
+    },
+    {
+      "source": "SOX10",
+      "target": "Tumorigenesis",
+      "label": "increases risk of",
+      "paper_slug": "editions/2026-12-12/story_2.html"
+    },
+    {
+      "source": "SOX10",
+      "target": "Genomic instability",
+      "label": "increases risk of",
+      "paper_slug": "editions/2026-12-12/story_2.html"
+    },
+    {
+      "source": "OLIG2",
+      "target": "Tumorigenesis",
+      "label": "increases risk of",
+      "paper_slug": "editions/2026-12-12/story_2.html"
+    },
+    {
+      "source": "OLIG2",
+      "target": "Genomic instability",
+      "label": "increases risk of",
+      "paper_slug": "editions/2026-12-12/story_2.html"
     }
   ]
 }
