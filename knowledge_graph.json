@@ -1055,6 +1055,50 @@
     {
       "id": "Tumorigenesis",
       "type": "Disease"
+    },
+    {
+      "id": "Rapamycin",
+      "type": "Drug"
+    },
+    {
+      "id": "mTOR",
+      "type": "Protein"
+    },
+    {
+      "id": "AKT",
+      "type": "Protein"
+    },
+    {
+      "id": "Stem Cell Exhaustion",
+      "type": "Hallmark"
+    },
+    {
+      "id": "Fractures",
+      "type": "Disease"
+    },
+    {
+      "id": "Immunosuppression",
+      "type": "Disease"
+    },
+    {
+      "id": "SIRT6",
+      "type": "Protein"
+    },
+    {
+      "id": "LINE1",
+      "type": "Gene"
+    },
+    {
+      "id": "DNA Repair",
+      "type": "Hallmark"
+    },
+    {
+      "id": "Heterochromatin Silencing",
+      "type": "Hallmark"
+    },
+    {
+      "id": "Lifespan",
+      "type": "Hallmark"
     }
   ],
   "links": [
@@ -3073,6 +3117,102 @@
       "target": "Genomic instability",
       "label": "increases risk of",
       "paper_slug": "editions/2026-12-12/story_2.html"
+    },
+    {
+      "source": "cellular senescence",
+      "target": "inflammaging",
+      "label": "increases",
+      "paper_slug": "editions/2026-12-19/story_0.html"
+    },
+    {
+      "source": "cellular senescence",
+      "target": "Cortical atrophy",
+      "label": "increases",
+      "paper_slug": "editions/2026-12-19/story_0.html"
+    },
+    {
+      "source": "cellular senescence",
+      "target": "tau",
+      "label": "increases",
+      "paper_slug": "editions/2026-12-19/story_0.html"
+    },
+    {
+      "source": "cellular senescence",
+      "target": "Neuroinflammation",
+      "label": "increases",
+      "paper_slug": "editions/2026-12-19/story_0.html"
+    },
+    {
+      "source": "Rapamycin",
+      "target": "mTOR",
+      "label": "inhibits",
+      "paper_slug": "editions/2026-12-19/story_1.html"
+    },
+    {
+      "source": "Rapamycin",
+      "target": "AKT",
+      "label": "inhibits",
+      "paper_slug": "editions/2026-12-19/story_1.html"
+    },
+    {
+      "source": "Rapamycin",
+      "target": "Stem Cell Exhaustion",
+      "label": "treats",
+      "paper_slug": "editions/2026-12-19/story_1.html"
+    },
+    {
+      "source": "Rapamycin",
+      "target": "Immunosuppression",
+      "label": "causes",
+      "paper_slug": "editions/2026-12-19/story_1.html"
+    },
+    {
+      "source": "Rapamycin",
+      "target": "metabolic dysfunction",
+      "label": "causes",
+      "paper_slug": "editions/2026-12-19/story_1.html"
+    },
+    {
+      "source": "Stem Cell Exhaustion",
+      "target": "Fractures",
+      "label": "causes",
+      "paper_slug": "editions/2026-12-19/story_1.html"
+    },
+    {
+      "source": "SIRT6",
+      "target": "DNA Repair",
+      "label": "increases",
+      "paper_slug": "editions/2026-12-19/story_2.html"
+    },
+    {
+      "source": "SIRT6",
+      "target": "LINE1",
+      "label": "inhibits",
+      "paper_slug": "editions/2026-12-19/story_2.html"
+    },
+    {
+      "source": "SIRT6",
+      "target": "Lifespan",
+      "label": "increases",
+      "paper_slug": "editions/2026-12-19/story_2.html"
+    },
+    {
+      "source": "SIRT6",
+      "target": "Heterochromatin Silencing",
+      "label": "promotes",
+      "paper_slug": "editions/2026-12-19/story_2.html"
+    },
+    {
+      "source": "Heterochromatin Silencing",
+      "target": "LINE1",
+      "label": "inhibits",
+      "paper_slug": "editions/2026-12-19/story_2.html"
+    },
+    {
+      "source": "LINE1",
+      "target": "Lifespan",
+      "label": "decreases",
+      "paper_slug": "editions/2026-12-19/story_2.html"
     }
   ]
 }
