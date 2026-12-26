@@ -1099,6 +1099,58 @@
     {
       "id": "Lifespan",
       "type": "Hallmark"
+    },
+    {
+      "id": "Anti-Apoptotic Pathways",
+      "type": "Protein"
+    },
+    {
+      "id": "Microglial Dysfunction",
+      "type": "Disease"
+    },
+    {
+      "id": "FOXO3",
+      "type": "Protein"
+    },
+    {
+      "id": "AHSG",
+      "type": "Protein"
+    },
+    {
+      "id": "Insulin Receptor",
+      "type": "Protein"
+    },
+    {
+      "id": "Liver Senescence",
+      "type": "Hallmark"
+    },
+    {
+      "id": "Age-Associated Frailty",
+      "type": "Disease"
+    },
+    {
+      "id": "Insulin Resistance",
+      "type": "Disease"
+    },
+    {
+      "id": "Spermidine",
+      "type": "Drug"
+    },
+    {
+      "id": "Thymic Involution",
+      "type": "Hallmark"
+    },
+    {
+      "id": "Organ Transplant Rejection",
+      "type": "Disease"
+    },
+    {
+      "id": "anti-CD45RB",
+      "type": "Drug"
+    },
+    {
+      "id": "anti-CD40L",
+      "type": "Drug"
     }
   ],
   "links": [
@@ -3213,6 +3265,138 @@
       "target": "Lifespan",
       "label": "decreases",
       "paper_slug": "editions/2026-12-19/story_2.html"
+    },
+    {
+      "source": "Senolytics",
+      "target": "cellular senescence",
+      "label": "inhibits",
+      "paper_slug": "editions/2026-12-26/story_0.html"
+    },
+    {
+      "source": "Senolytics",
+      "target": "Anti-Apoptotic Pathways",
+      "label": "inhibits",
+      "paper_slug": "editions/2026-12-26/story_0.html"
+    },
+    {
+      "source": "SASP",
+      "target": "Microglial Dysfunction",
+      "label": "causes",
+      "paper_slug": "editions/2026-12-26/story_0.html"
+    },
+    {
+      "source": "SASP",
+      "target": "Cortical atrophy",
+      "label": "accelerates",
+      "paper_slug": "editions/2026-12-26/story_0.html"
+    },
+    {
+      "source": "Cortical atrophy",
+      "target": "Alzheimer's disease",
+      "label": "causes",
+      "paper_slug": "editions/2026-12-26/story_0.html"
+    },
+    {
+      "source": "Cortical atrophy",
+      "target": "Cognitive Decline",
+      "label": "causes",
+      "paper_slug": "editions/2026-12-26/story_0.html"
+    },
+    {
+      "source": "Senolytics",
+      "target": "Neuroinflammation",
+      "label": "reduces",
+      "paper_slug": "editions/2026-12-26/story_0.html"
+    },
+    {
+      "source": "FOXO3",
+      "target": "AHSG",
+      "label": "increases",
+      "paper_slug": "editions/2026-12-26/story_1.html"
+    },
+    {
+      "source": "AHSG",
+      "target": "Insulin Receptor",
+      "label": "inhibits",
+      "paper_slug": "editions/2026-12-26/story_1.html"
+    },
+    {
+      "source": "AHSG",
+      "target": "Liver Senescence",
+      "label": "decreases",
+      "paper_slug": "editions/2026-12-26/story_1.html"
+    },
+    {
+      "source": "AHSG",
+      "target": "Systemic Inflammation",
+      "label": "decreases",
+      "paper_slug": "editions/2026-12-26/story_1.html"
+    },
+    {
+      "source": "AHSG",
+      "target": "Age-Associated Frailty",
+      "label": "treats",
+      "paper_slug": "editions/2026-12-26/story_1.html"
+    },
+    {
+      "source": "AHSG",
+      "target": "Liver Fibrosis",
+      "label": "treats",
+      "paper_slug": "editions/2026-12-26/story_1.html"
+    },
+    {
+      "source": "AHSG",
+      "target": "Insulin Resistance",
+      "label": "causes",
+      "paper_slug": "editions/2026-12-26/story_1.html"
+    },
+    {
+      "source": "AHSG",
+      "target": "metabolic dysfunction",
+      "label": "causes",
+      "paper_slug": "editions/2026-12-26/story_1.html"
+    },
+    {
+      "source": "Spermidine",
+      "target": "autophagy",
+      "label": "triggers",
+      "paper_slug": "editions/2026-12-26/story_2.html"
+    },
+    {
+      "source": "Spermidine",
+      "target": "Thymic Involution",
+      "label": "inhibits",
+      "paper_slug": "editions/2026-12-26/story_2.html"
+    },
+    {
+      "source": "Spermidine",
+      "target": "Inflammatory Cytokines",
+      "label": "inhibits",
+      "paper_slug": "editions/2026-12-26/story_2.html"
+    },
+    {
+      "source": "Spermidine",
+      "target": "Organ Transplant Rejection",
+      "label": "treats",
+      "paper_slug": "editions/2026-12-26/story_2.html"
+    },
+    {
+      "source": "anti-CD45RB",
+      "target": "Organ Transplant Rejection",
+      "label": "treats",
+      "paper_slug": "editions/2026-12-26/story_2.html"
+    },
+    {
+      "source": "anti-CD40L",
+      "target": "Organ Transplant Rejection",
+      "label": "treats",
+      "paper_slug": "editions/2026-12-26/story_2.html"
+    },
+    {
+      "source": "Thymic Involution",
+      "target": "Organ Transplant Rejection",
+      "label": "increases risk of",
+      "paper_slug": "editions/2026-12-26/story_2.html"
     }
   ]
 }
