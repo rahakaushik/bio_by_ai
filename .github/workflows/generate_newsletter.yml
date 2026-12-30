@@ -1,9 +1,10 @@
 name: Generate Bio By AI Newsletter
 
 on:
-  schedule:
-    - cron: '30 21 * * 5' # Run at 21:30 UTC (5:30 PM EDT) every Friday
-  workflow_dispatch: # Allow manual trigger
+  # Weekly schedule disabled (POC concluded; website remains live as-is on gh-pages)
+  # schedule:
+  #   - cron: '30 21 * * 5' # Run at 21:30 UTC (5:30 PM EDT) every Friday
+  workflow_dispatch: # Allow manual trigger only
 
 permissions:
   contents: write
